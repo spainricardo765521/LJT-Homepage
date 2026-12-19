@@ -7,19 +7,19 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD candidate in the HKUST NLP Group at the Hong Kong University of Science and Technology, advised by [Professor Junxian He](https://junshanhe.github.io/) relative no. My research focuses on natural language processing and machine learning.
+I am a first-year PhD candidate in the HKUST NLP Group at the Hong Kong University of Science and Technology, advised by Professor Junxian He, who leads the group and is also my PhD supervisor. My research focuses on natural language processing and machine learning.
 
-I received the B.Eng. degree from Shanghai Jiao Tong University in June 2024.
+I received the B.Eng. degree from Shanghai Jiao Tong University in June 2024, where Professor Junxian He previously advised me during my undergraduate studies.
 
 ## Education
 
 - **Ph.D. in Computer Science** (2024 - Present)
   - Hong Kong University of Science and Technology
-  - HKUST NLP Group (led by Professor Junxian He), PhD supervisor
+  - HKUST NLP Group, led by Professor Junxian He (PhD supervisor)
 
 - **B.Eng.** (2020 - 2024)
   - Shanghai Jiao Tong University
-  - Award: Zhiyuan Honor Scholarship (Shanghai Jiao Tong University)
+  - Award: Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
 
 ## Research Experience
 
@@ -34,12 +34,10 @@ I received the B.Eng. degree from Shanghai Jiao Tong University in June 2024.
   - Shanghai AI Lab
   - Advisor: Prof. Yu Cheng
 
-- **Undergraduate Studies** (2020 - 2024)
-  - Shanghai Jiao Tong University, previously advised by Professor Junxian He
+- **Undergraduate Researcher** (2020 - 2024)
+  - Shanghai Jiao Tong University, advised by Professor Junxian He
 
 ## Skills
-
-My research skills and areas of expertise:
 
 - Natural Language Processing (NLP)
 - Machine Learning (ML)
@@ -49,10 +47,10 @@ My research skills and areas of expertise:
 
 ## Publications
 
-A complete list is also available on the [Publications](/publications/) page and on my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
+This list is also available as a dedicated [Publications](/publications/) page and on my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
 
 1. [**SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**](/publication/synlogic)  
-   **Junteng Liu** (first author), Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, and Junxian He. 2025. *Arxiv*. Code repository available on GitHub.
+   **Junteng Liu** (first author), Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, and Junxian He. 2025. *Arxiv*. 
 
 2. [**On the Perception Bottleneck of VLMs for Chart Understanding**](/publication/perception-bottleneck-vlms-chart)  
    **Junteng Liu** (first author), Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, and Junxian He. 2025. *Arxiv*. Code repository: Vision4Chart.
@@ -73,5 +71,5 @@ A complete list is also available on the [Publications](/publications/) page and
 
 - Email: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 - GitHub: [github.com/Vicent0205](https://github.com/Vicent0205)
-- Google Scholar: [scholar.google.com/citations?user=tbK9jl4AAAAJ](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
+- Google Scholar: [scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
 - X (Twitter): [\@junteng88716710](https://twitter.com/junteng88716710)
