@@ -47,24 +47,24 @@ I received the B.Eng. degree from Shanghai Jiao Tong University in June 2024, wh
 
 ## Publications
 
-This list is also available as a dedicated [Publications](/publications/) page and on my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
+This list is also available as a dedicated [Publications]({{ site.baseurl }}/publications/) page and on my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
 
-1. [**SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**](/publication/synlogic)  
-   **Junteng Liu** (first author), Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, and Junxian He. 2025. *Arxiv*. 
+1. [**SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**]({{ site.baseurl }}/publication/synlogic)  
+   **Junteng Liu** (first author), Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, and Junxian He. 2025. *Arxiv*.
 
-2. [**On the Perception Bottleneck of VLMs for Chart Understanding**](/publication/perception-bottleneck-vlms-chart)  
+2. [**On the Perception Bottleneck of VLMs for Chart Understanding**]({{ site.baseurl }}/publication/perception-bottleneck-vlms-chart)  
    **Junteng Liu** (first author), Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, and Junxian He. 2025. *Arxiv*. Code repository: Vision4Chart.
 
-3. [**On the Universal Truthfulness Hyperplane Inside LLMs**](/publication/universal-truthfulness-hyperplane)  
+3. [**On the Universal Truthfulness Hyperplane Inside LLMs**]({{ site.baseurl }}/publication/universal-truthfulness-hyperplane)  
    **Junteng Liu** (first author), Shiqi Chen, Yu Cheng, and Junxian He. 2024. *EMNLP 2024*. Code repository: Universal_Truthfulness_Hyperplane.
 
-4. [**In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**](/publication/in-context-sharpness-as-alerts)  
+4. [**In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**]({{ site.baseurl }}/publication/in-context-sharpness-as-alerts)  
    Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, and Junxian He. 2024. *ICML 2024*.
 
-5. [**C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**](/publication/ceval)  
+5. [**C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**]({{ site.baseurl }}/publication/ceval)  
    Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, and Junxian He. 2023. *NeurIPS 2023*.
 
-6. [**Composing Parameter-Efficient Modules with Arithmetic Operations**](/publication/composing-parameter-efficient-modules)  
+6. [**Composing Parameter-Efficient Modules with Arithmetic Operations**]({{ site.baseurl }}/publication/composing-parameter-efficient-modules)  
    Jinghan Zhang, Shiqi Chen, **Junteng Liu**, and Junxian He. 2023. *NeurIPS 2023*.
 
 ## Contact
